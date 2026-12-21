@@ -892,7 +892,7 @@ class AlterSubscriptionTypePrinter(IntEnumPrinter):
     def ALTER_SUBSCRIPTION_OPTIONS(self, node, output):
         output.write('SET ')
         with output.expression(True):
-            output.print_name(node.options)
+            output.print_list(node.options)
 
     def ALTER_SUBSCRIPTION_CONNECTION(self, node, output):
         output.write('CONNECTION ')
